@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there 👋 I'm Yaroslav  
 
-<!--
-**yarstar12/yarstar12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student  
+🤖 Machine Learning engineer passionate about MLOps  
+⚙️ Exploring DevOps & cloud automation  
+🚀 IT entrepreneur experimenting with startups and side projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech stack
+- **Languages:** Python, Bash, SQL  
+- **ML/DL:** PyTorch, TensorFlow, Scikit-Learn  
+- **DevOps:** Docker, GitHub Actions, Linux  
+- **Other:** FastAPI, PostgreSQL  
+
+---
+
+📫 Reach me: [yargorshkolepov12@gmail.com](mailto:yargorshkolepov12@gmail.com)
